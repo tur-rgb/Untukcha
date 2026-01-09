@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesan untuk Chalisa</title>
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f0f2f5; /* Warna latar belakang lembut */
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            width: 100%;
+            overflow: hidden; /* Menyembunyikan teks saat keluar batas */
+            background: white;
+            padding: 20px 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .marquee-text {
+            display: inline-block;
+            white-space: nowrap;
+            font-size: 2rem;
+            font-weight: bold;
+            color: #25D366; /* Warna khas WhatsApp */
+            animation: jalan 10s linear infinite;
+        }
+
+        @keyframes jalan {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="text">
+            pesan untuk chalisa
+            </div>
+        </div>
+        
+        
+   <div class="container">
+        <div class="marquee-text">
+            Chalisa Aku Minta Maaf Ya Maafin Aku Ya
+        </div>
+    </div>
+
+</body>
+</html>
